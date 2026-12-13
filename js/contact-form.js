@@ -13,7 +13,7 @@
     var reply = String(d.get("email") || "").trim();
     var subject = String(d.get("subject") || "").trim() || "Message from bouallegui.pages.dev";
     var body = String(d.get("message") || "").trim() + "\n\n - \n" + from + " <" + reply + ">";
-    window.location.href = "mailto:ahmedtbou@tutamail.com"
+    window.location.href = "mailto:ahmed-taha.bouallegui@polytech-lille.net"
       + "?subject=" + encodeURIComponent(subject)
       + "&body=" + encodeURIComponent(body);
     if (note) note.classList.remove("hidden");

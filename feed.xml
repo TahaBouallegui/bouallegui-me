@@ -678,7 +678,7 @@ users.users.&lt;user&gt;.shell = self.packages.${pkgs.system}.environment;</code
   package = pkgs.git;
   env = {
     GIT_AUTHOR_NAME = "&lt;name&gt;";
-    GIT_AUTHOR_EMAIL = "ahmedtbou@tutamail.com";
+    GIT_AUTHOR_EMAIL = "ahmed-taha.bouallegui@polytech-lille.net";
   };
 };</code></pre>
         <p class="leading-relaxed">The practical effect shows up when you set up a new machine. There is no dotfile to copy, and no window where commits go out with the wrong address because the config had not been written yet. The <code class="font-mono text-sm text-ocean-dark">git</code> on <code class="font-mono text-sm text-ocean-dark">PATH</code> already knows who is using it.</p>

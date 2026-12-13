@@ -63,7 +63,7 @@ packages.git = inputs.wrappers.lib.wrapPackage {
   package = pkgs.git;
   env = {
     GIT_AUTHOR_NAME = "<name>";
-    GIT_AUTHOR_EMAIL = "ahmedtbou@tutamail.com";
+    GIT_AUTHOR_EMAIL = "ahmed-taha.bouallegui@polytech-lille.net";
   };
 };
 ```

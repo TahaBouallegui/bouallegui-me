@@ -146,8 +146,10 @@ location ~* \.(woff2)$ { add_header Cache-Control "public, max-age=31536000, imm
   at the contact page rather than at a repo. The website repository itself went public with the
   deploy, which also published the code excerpts quoted in the wireless note (labelled not public
   on the page) and the institution marks in `cv/img/`.
-- A domain-shaped email (forwarded from the VPS) in place of the Gmail address. Deferred: the
-  domain purchase is on hold, the `bouallegui.pages.dev` name is fine for now.
+- The contact email is the Polytech Lille address, `ahmed-taha.bouallegui@polytech-lille.net`,
+  everywhere the old tutamail one used to appear: page footers, both contact pages,
+  `js/contact-form.js`, the three CV sources, the quoted config in the my-shell note and the
+  generated feed. The old domain-shaped-email open item is closed by this.
 - The hero bundles three 0.186.1 into `js/vendor/hero.bundle.js` (539,701 bytes, 135 KB gzipped)
   instead of pulling it from unpkg, so no third-party script is fetched at page load. `js/hero-loader.js`
   only asks for it when the hero is on screen and motion is allowed. Rebuild the bundle with
